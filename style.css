@@ -272,7 +272,8 @@ textarea.input { height: 180px; padding: 10px; resize: vertical; line-height: 1.
   .close-box { position: absolute; left: calc(294 * var(--u)); top: calc(80 * var(--u)); width: calc(73 * var(--u)); height: calc(74 * var(--u)); border-width: max(1.5px, calc(2 * var(--u))); }
   .close-box svg { width: calc(51 * var(--u)); height: calc(53 * var(--u)); }
   .page-request .logo { position: absolute; left: calc(1028 * var(--u)); top: calc(35 * var(--u)); }
-  .request { grid-template-columns: calc(890 * var(--u)) calc(550 * var(--u)); margin: calc(-5 * var(--u)) 0 0 calc(294 * var(--u)); }
+  /* The box starts where the cross's box ends, so the two share one border line. */
+  .request { grid-template-columns: calc(890 * var(--u)) calc(550 * var(--u)); margin: calc(5 * var(--u) - max(1.5px, calc(2 * var(--u)))) 0 0 calc(294 * var(--u)); }
   .request-photo { height: calc(732 * var(--u)); width: calc(552 * var(--u)); aspect-ratio: auto; }
   /* The box is as tall as the photo beside it; the form scrolls inside it. */
   .request { align-items: stretch; }
