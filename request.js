@@ -6,7 +6,7 @@
   const send = form.querySelector('.send');
   const online = /^https?:$/.test(location.protocol);
   if (online) {
-    form.elements._next.value = new URL('../sent.html', location.href).href;
+    form.elements._next.value = new URL(form.dataset.next || '../sent.html', location.href).href;
     form.elements.Page.value = location.href.replace(/-request\.html.*$/, '.html');
   }
   const say = html => { note.innerHTML = html; note.hidden = false; note.scrollIntoView({ block: 'nearest' }); };
