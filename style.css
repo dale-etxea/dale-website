@@ -1,7 +1,7 @@
 /* dale: on computers every measurement is the pixel value from the 1920px
    Photoshop mockups multiplied by --u, so each page scales with the window. */
 :root {
-  --paper: #fffcd7;
+  --paper: #fffddd;
   --maroon: #7a3b3a;
   --maroon-dark: #5e2c2b;
   --blue: #b3cfe6;
@@ -287,7 +287,7 @@ textarea.input { height: 180px; padding: 10px; resize: vertical; line-height: 1.
   .request-box::after {
     content: ""; position: sticky; bottom: calc(-60 * var(--u)); display: block;
     height: calc(70 * var(--u)); margin-top: calc(-70 * var(--u)); pointer-events: none;
-    background: linear-gradient(rgba(255, 252, 215, 0), var(--paper) 85%);
+    background: linear-gradient(rgba(255, 253, 221, 0), var(--paper) 85%);
     transition: opacity 0.2s;
   }
   .request-box.is-end::after { opacity: 0; }
@@ -336,7 +336,7 @@ textarea.input { height: 180px; padding: 10px; resize: vertical; line-height: 1.
 .page-archive .title { margin: 4px 20px 10px; }
 .page-archived .nav span, .page-archived .icon-link { color: #fff; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35); }
 /* The site maroon, with a soft cream glow so it stays readable on dark photos */
-.page-archived .nav [aria-current] span { color: var(--maroon); text-shadow: 0 0 10px rgba(255, 252, 215, 0.75), 0 0 2px rgba(255, 252, 215, 0.6); }
+.page-archived .nav [aria-current] span { color: var(--maroon); text-shadow: 0 0 10px rgba(255, 253, 221, 0.75), 0 0 2px rgba(255, 253, 221, 0.6); }
 @media (hover: hover) { .page-archived .nav a[href]:hover span, .page-archived .icon-link[href]:hover { color: var(--blue); } }
 
 .scene { --lap: 56px; --gap: 12px; --edge: 8px; position: relative; padding: 0 20px 24px; }
@@ -526,9 +526,9 @@ textarea.input { height: 180px; padding: 10px; resize: vertical; line-height: 1.
 .foot-col li { font-size: 15px; line-height: 1.5; }
 .foot-col small { font-size: 0.75em; color: var(--blue); }
 .foot-col span { opacity: 0.75; }
-.foot a { text-decoration: underline; text-decoration-color: rgba(255, 252, 215, 0.35); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.foot a { text-decoration: underline; text-decoration-color: rgba(255, 253, 221, 0.35); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 @media (hover: hover) { .foot a:hover { color: var(--blue); text-decoration-color: currentColor; } }
-.foot-base { margin-top: 28px; padding-top: 14px; border-top: 1px solid rgba(255, 252, 215, 0.25); font-size: 14px; letter-spacing: 0.02em; }
+.foot-base { margin-top: 28px; padding-top: 14px; border-top: 1px solid rgba(255, 253, 221, 0.25); font-size: 14px; letter-spacing: 0.02em; }
 @container (min-width: 600px) {
   .foot { padding: 42px 40px 22px; }
   /* three columns with the same space between each of them */
