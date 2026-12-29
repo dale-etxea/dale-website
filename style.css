@@ -2,9 +2,9 @@
    Photoshop mockups multiplied by --u, so each page scales with the window. */
 :root {
   --paper: #fffcd7;
-  --maroon: #754543;
-  --maroon-dark: #5d3533;
-  --blue: #bbcfde;
+  --maroon: #7a3b3a;
+  --maroon-dark: #5e2c2b;
+  --blue: #b3cfe6;
   --ink: #000;
   --hint: #6f6d66;
   --helvetica: Helvetica, "Helvetica Neue", Arial, sans-serif;
@@ -328,7 +328,7 @@ textarea.input { height: 180px; padding: 10px; resize: vertical; line-height: 1.
    photos (the ARCHIVE PAGE.psd mockup). Each .scene is one background
    photo; the first row of the next scene laps up over the one before.
    ===================================================================== */
-:root { --yellow: #fbf3c0; --tile-line: #c3d6e6; }
+:root { --yellow: var(--paper); --tile-line: var(--blue); }
 .page.page-archive, .page.page-archived { padding: 0; }
 .page-archived .bar { position: absolute; z-index: 5; top: 0; left: 0; right: 0; padding: 14px 20px 0; }
 /* The archive page opens with the shop's cream header; its photographs start below it */
