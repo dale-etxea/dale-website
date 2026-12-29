@@ -231,16 +231,18 @@ textarea.input { height: 180px; padding: 10px; resize: vertical; line-height: 1.
 
   /* menu */
   .bar { display: block; position: relative; height: calc(118 * var(--u)); }
-  .nav { position: absolute; left: calc(113 * var(--u)); right: calc(100% - 1562 * var(--u)); top: calc(82 * var(--u)); transform: translateY(-50%); }
+  .nav { position: absolute; left: calc(113 * var(--u)); right: calc(100% - 1556.5 * var(--u)); top: calc(82 * var(--u)); transform: translateY(-50%); }
   .nav ul { gap: calc(31 * var(--u)); }
   .nav-services { margin-left: auto; }        /* computers only: Services sits beside the Instagram icon */
   .nav a { min-height: 0; padding: calc(8 * var(--u)) 0; }
   .nav span { font-size: max(14px, calc(27 * var(--u))); letter-spacing: 0.02em; }
-  .bar-end { position: absolute; left: calc(1604 * var(--u)); top: calc(22 * var(--u)); align-items: flex-start; gap: calc(14 * var(--u)); }
+  /* Services, the two icons as a pair, and the logo: 31 apart, like Shop and Archive */
+  .bar-end { position: absolute; left: calc(1587 * var(--u)); top: calc(22 * var(--u)); align-items: flex-start; gap: calc(14 * var(--u)); }
   .icon-link { min-width: 0; min-height: 0; margin-top: calc(48 * var(--u)); }
   .icon-instagram svg { width: calc(24 * var(--u)); }
   .icon-email { margin-top: calc(49 * var(--u)); }
   .icon-email svg { width: calc(31 * var(--u)); }
+  .bar-end .logo { margin-left: calc(17 * var(--u)); }
   .logo img { width: calc(115 * var(--u)); }
 
   /* shop and archive */
