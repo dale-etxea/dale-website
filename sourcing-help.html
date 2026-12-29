@@ -6,7 +6,7 @@
 <title>Help me find something | dale</title>
 <meta name="description" content="Help me find something: ask dale to source it for you.">
 <meta name="theme-color" content="#fffddd">
-<link rel="stylesheet" href="style.css?v=1798548712">
+<link rel="stylesheet" href="style.css?v=1798565270">
 <link rel="preload" as="image" href="images/loading-1.png">
 <link rel="preload" as="image" href="images/loading-2.png">
 <link rel="preload" as="image" href="images/loading-3.png">
@@ -23,60 +23,22 @@
   </header>
   <main>
     <div class="request request-plain">
-      <div class="request-box">
+      <div class="request-box is-end" data-fill="Designer, brand or model:" data-pieces="{}">
         <h1 class="request-title">HELP ME FIND SOMETHING</h1>
-        <p class="request-intro light">Tell us about the space and what you need. We’ll send you some options, with photos and a final price for each.<br>It’s free and there’s no obligation.</p>
-        <form class="request-form sourcing-form" method="POST" action="https://formsubmit.co/dale@dale.eus" data-connected="1" data-next="sourcing-sent.html" data-what="Need" data-sold='{}'>
-          <input type="hidden" name="_subject" value="Help finding something">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_autoresponse" value="Thank you for your request. We have received it and will email you back soon to tell you when to expect options. dale">
-          <input type="hidden" name="_next" value="">
-          <input type="hidden" name="Page" value="">
-          <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="fields fields-2 group">
-            <label><span class="field-label light">* What do you need?</span><input class="input" type="text" name="Need" placeholder="Drawers, lamp, painting..." required></label>
-            <label><span class="field-label light">* What is it for?</span><input class="input" type="text" name="Use" placeholder="Storage in a bathroom" required></label>
-          </div>
-          <fieldset class="group">
-            <legend class="group-label light">Maximum size (cm)</legend>
-            <div class="fields src-size">
-              <input class="input" type="text" inputmode="decimal" name="Max width" placeholder="Width" aria-label="Maximum width in cm">
-              <input class="input" type="text" inputmode="decimal" name="Max height" placeholder="Height" aria-label="Maximum height in cm">
-              <input class="input" type="text" inputmode="decimal" name="Max depth" placeholder="Depth" aria-label="Maximum depth in cm">
-            </div>
-          </fieldset>
-          <fieldset class="group">
-            <legend class="group-label light">* Budget</legend>
-            <div class="fields pick-4">
-              <label class="choice"><input type="radio" name="Budget" value="Under 100€" required> Under 100€</label>
-              <label class="choice"><input type="radio" name="Budget" value="100–300€" required> 100–300€</label>
-              <label class="choice"><input type="radio" name="Budget" value="300–600€" required> 300–600€</label>
-              <label class="choice"><input type="radio" name="Budget" value="Over 600€" required> Over 600€</label>
-            </div>
-          </fieldset>
-          <div class="fields fields-1 group">
-            <label><span class="field-label light">Colours and materials</span><input class="input" type="text" name="Colours and materials" placeholder="Any you like, or don’t"></label>
-          </div>
-          <div class="fields fields-2 group">
-            <label><span class="field-label light">* Where are you?</span><input class="input" type="text" name="Town" placeholder="Town" required></label>
-            <label><span class="field-label light">When do you need it?</span><input class="input" type="text" name="When" placeholder="No rush, by March..."></label>
-          </div>
-          <div class="fields fields-2 group">
-            <label><span class="field-label light">* Your name</span><input class="input" type="text" autocomplete="name" name="name" required></label>
-            <label><span class="field-label light">* Your email</span><input class="input" type="email" autocomplete="email" name="email" required></label>
-          </div>
-          <label class="group"><span class="field-label light">Anything else</span><textarea class="input" name="message" placeholder="Pieces you like, how much wear is okay, narrow stairs or no lift..."></textarea></label>
-          <p class="src-note light"><strong>Have photos?</strong> Send them on <a href="https://www.instagram.com/dale_etxea/">Instagram</a>, @dale_etxea, with your name so we can match them to your request.</p>
-          <p class="form-note" role="alert" hidden></p>
-          <div class="send-row"><button class="send" type="submit">SEND</button></div>
-        </form>
+        <p class="request-item" hidden></p>
+        <p class="request-intro light">Tell us what you need and what it’s for, the maximum size, your budget and where you are. We’ll send you some options, with photos and a final price for each.<br>It’s free and there’s no obligation.</p>
+        <div class="contact-ways">
+          <a class="contact-way contact-email" href="mailto:dale@dale.eus?subject=Help%20finding%20something&amp;body=Hi%2C%20I%E2%80%99d%20like%20help%20finding%20something.%0D%0A%0D%0AWhat%20I%20need%3A%20%0D%0AWhat%20it%E2%80%99s%20for%3A%20%0D%0AMaximum%20size%3A%20%0D%0ABudget%3A%20%0D%0AColours%20and%20materials%3A%20%0D%0ATown%20or%20city%3A%20%0D%0AWhen%20I%20need%20it%3A%20%0D%0A" data-subject="Help finding something" data-body="Hi, I’d like help finding something.&#10;&#10;What I need: &#10;What it’s for: &#10;Maximum size: &#10;Budget: &#10;Colours and materials: &#10;Town or city: &#10;When I need it: &#10;">EMAIL US</a>
+          <a class="contact-way" href="https://www.instagram.com/dale_etxea/">INSTAGRAM</a>
+        </div>
+        <p class="contact-write light">Or write to <strong class="contact-address">dale@dale.eus</strong> <button type="button" class="contact-copy" aria-live="polite" hidden>COPY</button></p>
+        <p class="src-note light"><strong>Have photos?</strong> Attach them to your email or send them on <a href="https://www.instagram.com/dale_etxea/">Instagram</a>.</p>
       </div>
     </div>
   </main>
 </div>
 
-<script src="sourcing.js?v=1798547910" defer></script>
-<script src="request.js?v=1798496278" defer></script>
-<script src="loader.js?v=1798548712"></script>
+<script src="contact.js?v=1798565217" defer></script>
+<script src="loader.js?v=1798565270"></script>
 </body>
 </html>
