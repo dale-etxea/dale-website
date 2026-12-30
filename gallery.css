@@ -1,0 +1,284 @@
+/* dale, gallery look (2026-12-30): a layer over style.css and services.css.
+   Cotton paper and carbon ink, an archive serif for names and texts, a typewriter face for labels. */
+:root {
+  --bg-primary: #F5F2EB; --bg-secondary: #EAE6DD;
+  --text-primary: #1A1918; --text-secondary: #6E6A63; --border-subtle: #DCD7CD;
+  --serif: 'Times New Roman', Times, 'EB Garamond', Georgia, serif;
+  --mono: 'Courier New', Courier, 'IBM Plex Mono', monospace;
+  --paper: var(--bg-primary); --ink: var(--text-primary); --hint: var(--text-secondary);
+  --helvetica: var(--serif); --helvetica-light: var(--serif);
+  --tile-line: transparent; --card-line: var(--text-primary); --card-text: var(--text-primary);
+}
+body { line-height: 1.3; }
+body, body * { -webkit-text-stroke-width: 0; }
+
+/* ---- names, headings and texts: the serif ---- */
+.name, .piece-title, .more-head h2, .request-title, .request-item, .row-name, .label-title, .chapter h2, .sold-more h2,
+.src h2, .src .src-intro h2, .src-option h3, .sent h1, .svc-card h2, .ctr-offer strong, .nav-next {
+  font-family: var(--serif); font-weight: 400; font-style: normal; letter-spacing: -0.015em; line-height: 1.25; color: inherit;
+}
+.request-title { text-transform: none; }
+.row-place, .label-place { font-style: italic; }
+.piece-title, .label-title { line-height: 1.12; }
+.src-photos strong, .src-note strong, .contact-address, .how-steps strong { font-family: inherit; font-weight: 400; }
+.how-steps strong { font-style: italic; }
+
+/* ---- menu, prices, labels, buttons and facts: the typewriter ---- */
+.nav span, .price, .buy-price, .buy-price small, .buy-button, .label-kicker, .label-details dt, .strip-count, .zoom-count,
+.contact-way, .contact-copy, .how-toggle, .how .how-request, .src-option .buy-button, .how-steps li::before,
+.foot-col h2, .foot-col li, .foot-base, .foot-col small, .archive-nav small, .nav-back, .how-link, .ctr-note, .poster figcaption {
+  font-family: var(--mono); font-weight: 400; font-style: normal; font-size: 0.75rem; line-height: 1.5;
+  letter-spacing: 0.08em; text-transform: uppercase; -webkit-text-stroke: 0.02em currentColor;
+}
+.nav [aria-current] { font-weight: 400; }
+.price { margin-top: 5px; color: var(--text-secondary); }
+
+/* ---- photographs without frames ---- */
+.frame, .main-photo, .tile-frame, .strip-photo, .chapter-photo, .poster img, .ctr-more img, .zoom-figure { border: 0; border-radius: 0; box-shadow: none; }
+.frame { background: var(--bg-secondary); }
+.zoom-figure, .main-photo, .product .strip-photo { background: none; }
+/* studio photos on white: the white becomes the paper */
+.frame.is-contain { background: var(--bg-primary) !important; }
+.frame.is-contain img, .is-studio { mix-blend-mode: multiply; }
+.frame.is-contain > img:first-child { transition: opacity 0.45s ease; }
+@media (hover: hover) { .card:hover .frame.is-contain:has(.frame-next) > img:first-child { opacity: 0; } }
+
+/* ---- hairlines instead of heavy boxes ---- */
+.request-box, .close-box, .contact-way, .contact-copy, .how-toggle, .how-request, .how-body, .buy-price, .buy-button, .src-option, .svc-card, .input, .choice, .send { border: 1px solid var(--text-primary) !important; }
+.src-option .buy-button { border-width: 1px 0 0 !important; }
+.label { border: 0; }
+.zoom-close { border: 0; }
+.label-details, .label-details div, .ctr-offer li, .src-photos, .how-steps li { border-color: var(--border-subtle) !important; border-width: 1px 0 0; }
+.label-details { border-top-width: 0; }
+.label-details div:last-child { border-bottom-width: 1px; }
+.scene[data-edge] > .scene-bg { border-top-color: var(--paper); }
+
+/* ---- title: same words and colours, a finer ink line ---- */
+.title path { stroke: var(--text-primary); }
+
+/* ---- the buying box ---- */
+.buy-button { background: var(--maroon); color: var(--bg-primary); }
+.product .label .buy-button, .product .label .buy-price { min-height: 56px; font-size: 0.75rem; line-height: 1.4; }
+.product .label .buy-price { font-size: 0.875rem; }
+.product .label .buy-button { margin-left: -1px; padding: 0 10px; }
+
+/* ---- foot: stone on paper ---- */
+.foot { background: var(--bg-secondary); color: var(--text-secondary); }
+.foot-logo img { filter: none; }
+.foot-col h2 { color: var(--text-primary); }
+.foot-col small { color: inherit; }
+.foot-col span { opacity: 1; }
+.foot a { text-decoration-color: transparent; }
+.foot-base { border-top-color: var(--border-subtle); }
+.archive-nav small, .label-kicker { color: var(--text-secondary); }
+@media (hover: hover) { .foot a:hover { color: var(--maroon); } }
+
+/* ---- rhythm: phone ---- */
+.grid { gap: 44px 16px; }
+.caption { margin-top: 12px; font-size: 16px; line-height: 1.25; letter-spacing: 0; }
+.title { margin-bottom: 26px; }
+.more { margin-top: 72px; }
+.row + .row { margin-top: 38px; }
+
+@container (min-width: 600px) {
+  .grid { gap: 56px 32px; }
+  .caption { font-size: 18px; }
+}
+@container (min-width: 1000px) {
+  .nav span, .price, .buy-price, .buy-button, .label-kicker, .label-details dt, .strip-count, .contact-way, .contact-copy, .how-toggle, .how .how-request,
+  .src-option .buy-button, .foot-col h2, .foot-col li, .foot-base, .archive-nav small, .nav-back, .how-link, .ctr-note, .poster figcaption,
+  .product .label .buy-button { font-size: max(12px, calc(17 * var(--u))); line-height: 1.5; }
+  .product .label .buy-price { font-size: max(14px, calc(22 * var(--u))); }
+  .hero { height: calc(200 * var(--u)); }
+  .grid { gap: calc(84 * var(--u)) calc(44 * var(--u)); }
+  .caption { margin-top: calc(18 * var(--u)); font-size: max(16px, calc(27 * var(--u))); }
+  .price { margin-top: calc(8 * var(--u)); }
+  .more { margin-top: calc(90 * var(--u)); }
+  .more .grid { --g: calc(44 * var(--u)); }
+  .page { padding-bottom: calc(140 * var(--u)); }
+  .request-box::after { background: linear-gradient(rgba(245, 242, 235, 0), var(--paper) 85%); }
+  .product .label { padding: 0 calc(30 * var(--u)) 0 0; }
+  .product-text { font-size: max(16px, calc(28 * var(--u))); line-height: 1.4; }
+  .foot-col li { line-height: 1.8; }
+}
+
+/* studio photos: lift the pale grey to white, then let it become the paper */
+.frame.is-contain img { filter: brightness(1.09); }
+.strip-photo:has(img[src*="/fase-520c-lamp/"], img[src*="pieces/cesca-chairs/"]) { background: var(--bg-primary) !important; }
+:is(.strip-photo img, .request-photo):is([src*="/fase-520c-lamp/"], [src*="pieces/cesca-chairs/"]) { mix-blend-mode: multiply; filter: brightness(1.09); }
+
+/* Furniture sourcing and European container: their black titles join the serif headings */
+.page-sourcing .title svg, .page-container .title svg { display: none; }
+.page-sourcing .title::after, .page-container .title::after { font-family: var(--serif); font-size: 40px; line-height: 1.1; letter-spacing: -0.025em; white-space: nowrap; }
+.page-sourcing .title::after { content: "Furniture sourcing"; }
+.page-container .title::after { content: "European container"; }
+@container (min-width: 1000px) { .page-sourcing .title::after, .page-container .title::after { font-size: calc(96 * var(--u)); line-height: 0.95; } }
+
+/* things to press read a little larger than labels */
+.contact-way, .how-toggle, .how .how-request, .src-option .buy-button { font-size: 0.8125rem; }
+.contact-way { min-height: 54px; }
+.svc-card h2 { font-size: min(3.6cqi, 24px); text-transform: none; }
+@container (min-width: 1000px) {
+  .contact-way, .how-toggle, .how .how-request, .src-option .buy-button { font-size: max(13px, calc(19 * var(--u))); }
+  .svc-card h2 { font-size: calc(32 * var(--u)); }
+}
+
+/* container gallery: product photos on white sink into the paper too */
+.ctr-more img { background: none; }
+.ctr-more li { background: var(--bg-primary); }
+.ctr-more li img { mix-blend-mode: multiply; }
+.ctr-offer strong { font-style: italic; }
+/* product facts line up with the page's margin */
+.product .label { padding-left: 0; }
+@container (max-width: 999.98px) { .product .label { padding: 10px 0 0; } }
+/* the rental buttons keep their distance from the pieces */
+.how { margin-bottom: 36px; }
+.request-box .how { margin-bottom: 0; }
+@container (min-width: 1000px) { .how { margin-bottom: calc(60 * var(--u)); } .request-box .how { margin-bottom: 0; } }
+/* menu over the archive's photographs: heavier, so the thin letters hold */
+.page-archived .nav span { font-weight: 700; }
+
+/* ===== round 2: the thin frame back ===== */
+:root { --line: 1px; }
+.name, .piece-title, .more-head h2, .request-title, .request-item, .row-name, .label-title, .chapter h2, .sold-more h2,
+.src h2, .src .src-intro h2, .src-option h3, .sent h1, .svc-card h2, .ctr-offer strong, .nav-next { letter-spacing: 0; }
+.page-sourcing .title::after, .page-container .title::after { letter-spacing: -0.01em; font-size: 36px; }
+/* Eurostile has no italic: weight and colour do that job */
+.row-place, .label-place, .label-story, .how-steps strong, .ctr-offer strong { font-style: normal; }
+.how-steps strong, .ctr-offer strong { font-weight: 700; }
+.caption { font-size: 15px; }
+.product-text, .desc { line-height: 1.45; }
+
+.frame, .main-photo, .product .strip-photo, .ctr-more img, .request-photo, .zoom-figure { border: var(--line) solid var(--text-primary); }
+.tile-frame, .page-archived .strip-photo { border: var(--line) solid var(--blue); }
+@container (min-width: 600px) { .caption { font-size: 17px; } }
+@container (min-width: 1000px) {
+  .page { --line: max(1px, calc(1.5 * var(--u))); }
+  .caption { font-size: max(15px, calc(25 * var(--u))); }
+  .product-text { font-size: max(15px, calc(25 * var(--u))); line-height: 1.5; }
+  .page-sourcing .title::after, .page-container .title::after { font-size: calc(84 * var(--u)); line-height: 1.05; }
+}
+
+/* ===== round 3: the typewriter face for everything ===== */
+:root { --serif: var(--mono); }
+body, .name, .piece-title, .more-head h2, .request-title, .request-item, .row-name, .label-title, .chapter h2, .sold-more h2,
+.src h2, .src .src-intro h2, .src-option h3, .svc-card h2, .ctr-offer strong, .nav-next { letter-spacing: -0.02em; }
+/* Courier is drawn very thin: a touch of ink so texts read comfortably */
+.name, .request-item, .request-intro, .desc, .product-text, .label-details dd, .intro-line, .src-intro p, .src-option p, .how-steps, .how-intro, .ctr-offer li, .ctr-text, .ctr-more li span, .src-photos, .src-note, .contact-write, .label-text, .label-story, .chapter .light, .row-place, .label-place, .row-note { -webkit-text-stroke: 0.022em currentColor; }
+.piece-title, .label-title, .more-head h2, .request-title, .row-name, .chapter h2, .sold-more h2, .src h2, .src .src-intro h2, .src-option h3, .svc-card h2 { font-weight: 700; }
+.caption { font-size: 13px; line-height: 1.35; }
+.label-title { font-size: 21px; line-height: 1.2; }
+.label-place { font-size: 15px; }
+.desc, .product-text, .label-text, .label-story, .chapter .light, .request-item, .request-intro, .src-intro p, .src-option p, .ctr-offer li, .ctr-text, .contact-write, .how-intro { font-size: 15px; line-height: 1.5; }
+.label-details div, .how-steps li, .src-how .how-steps li, .ctr-more li span, .src-photos, .intro-line { font-size: 14px; line-height: 1.45; }
+.request-title { font-size: 18px; text-transform: uppercase; }
+.src h2, .src .src-intro h2, .more-head h2 { font-size: 20px; }
+.src-option h3 { font-size: 17px; }
+.svc-card h2 { font-size: min(3cqi, 19px); }
+.row-name { font-size: 16px; } .row-place { font-size: 14px; }
+
+/* big titles: same three colours with their ink outline, typed */
+.page .title-type::after { content: none !important; }
+.title-type { font-family: var(--mono); font-weight: 700; letter-spacing: -0.04em; line-height: 1.2; white-space: nowrap;
+  font-size: min(40px, calc((100cqi - 40px) / (var(--n) * 0.565))); }
+.title-type span { -webkit-text-stroke: 2px var(--text-primary); paint-order: stroke fill; }
+.title-type .t-ink { -webkit-text-stroke: 0; color: var(--text-primary); }
+.title-type .t-maroon, .title-type .t-blue, .title-type .t-clear { background: none; }
+
+@container (min-width: 600px) {
+  .caption { font-size: 15px; }
+  .title-type { font-size: min(44px, calc((100cqi - 80px) / (var(--n) * 0.565))); }
+}
+@container (min-width: 1000px) {
+  .title-type { font-size: calc(76 * var(--u)); line-height: calc(88 * var(--u)); }
+  .title-type span { -webkit-text-stroke-width: max(2px, calc(3 * var(--u))); }
+  .title-type .t-ink { -webkit-text-stroke-width: 0; }
+  .caption { font-size: max(13px, calc(21 * var(--u))); }
+  .label-title { font-size: calc(34 * var(--u)); line-height: calc(42 * var(--u)); }
+  .label-place { font-size: max(13px, calc(23 * var(--u))); }
+  .desc, .product-text, .label-text, .label-story, .chapter .light, .request-item, .request-intro, .src-intro p, .ctr-offer li, .ctr-text, .contact-write, .how-intro { font-size: max(14px, calc(23 * var(--u))); line-height: 1.55; }
+  .label-details div, .src-option p, .how-steps li, .src-how .how-steps li, .request-box .how-steps li, .ctr-more li span, .src-photos, .intro-line { font-size: max(13px, calc(20 * var(--u))); line-height: 1.5; }
+  .request-title { font-size: calc(29 * var(--u)); }
+  .src h2, .src .src-intro h2 { font-size: calc(38 * var(--u)); }
+  .more-head h2 { font-size: calc(44 * var(--u)); }
+  .src-option h3 { font-size: calc(28 * var(--u)); }
+  .svc-card h2 { font-size: calc(24 * var(--u)); }
+  .row-name { font-size: calc(26 * var(--u)); } .row-place { font-size: calc(23 * var(--u)); }
+}
+
+/* titles, second try: plain typed words in flat colour, no outline */
+.title-type { font-weight: 400; letter-spacing: -0.055em; font-size: min(40px, calc((100cqi - 40px) / (var(--n) * 0.55))); }
+.title-type span, .title-type .t-ink { -webkit-text-stroke: 0.028em currentColor; }
+.title-type .t-maroon { color: var(--maroon); }
+.title-type .t-blue { color: #86AECB; }          /* the logo blue, a step deeper so it reads on paper */
+.title-type .t-clear, .title-type .t-ink { color: var(--text-primary); }
+@container (min-width: 600px) { .title-type { font-size: min(46px, calc((100cqi - 80px) / (var(--n) * 0.55))); } }
+@container (min-width: 1000px) { .title-type { font-size: calc(80 * var(--u)); } }
+.src-photos strong { -webkit-text-stroke: inherit; }
+/* owner, 2026-12-30: black, light blue, black */
+.title-type .t-maroon { color: var(--text-primary); }
+
+/* ===== loading screen: the motif four times, like an ellipsis ("new loading screen loop.psd") ===== */
+.loader-row { position: relative; width: min(78vw, max(34.17vw, 420px)); aspect-ratio: 656 / 86; }
+.loader .loader-row img { position: absolute; top: 0; width: 22.26%; height: auto; opacity: 1; animation: none; }
+.loader .loader-row img:nth-child(2) { left: 25.6%; top: 11.6%; }
+.loader .loader-row img:nth-child(3) { left: 51.8%; }
+.loader .loader-row img:nth-child(4) { left: 77.8%; top: 11.6%; }
+.loader .loader-row img:nth-child(even) { transform: scaleY(-1); }
+@media (prefers-reduced-motion: no-preference) {
+  .loader .loader-row img:nth-child(2) { animation: dot-2 0.84s step-end infinite; }
+  .loader .loader-row img:nth-child(3) { animation: dot-3 0.84s step-end infinite; }
+  .loader .loader-row img:nth-child(4) { animation: dot-4 0.84s step-end infinite; }
+}
+@keyframes dot-2 { 0% { opacity: 0; } 17% { opacity: 1; } }
+@keyframes dot-3 { 0% { opacity: 0; } 34% { opacity: 1; } }
+@keyframes dot-4 { 0% { opacity: 0; } 51% { opacity: 1; } }
+
+/* services cards: titles set like the menu */
+.svc-card h2 { font-weight: 400; text-transform: uppercase; letter-spacing: 0.08em; font-size: min(3.1cqi, 15px); line-height: 1.5; -webkit-text-stroke: 0.02em currentColor; }
+@container (min-width: 1000px) { .svc-card h2 { font-size: max(12px, calc(19 * var(--u))); } }
+/* owner, 2026-12-30: all black, the Basque word in bold instead of blue */
+.title-type .t-blue { color: var(--text-primary); font-weight: 700; -webkit-text-stroke: 0; }
+@media (hover: hover) { a.svc-card:hover h2 { text-decoration: none; } }
+
+/* ===== featured pieces: a full-width background with one large photo on a sheet of paper ===== */
+.feature { grid-column: 1 / -1; position: relative; display: flex; width: 100cqi; margin: 12px 0 12px calc(50% - 50cqi); padding: 56px 20px; overflow: hidden; background: var(--bg-secondary); }
+.can-reveal .page-shop .item.feature { transform: none; }
+.feature-plain { background: var(--maroon); }
+.feature-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.feature-center { justify-content: center; }
+.feature-right { justify-content: flex-end; }
+.feature .card { position: relative; width: 74%; background: var(--paper); }
+.feature .frame { border: 0; }
+.feature .caption { margin: 0; padding: 14px 14px 16px; }
+@container (min-width: 600px) { .feature { padding: 80px 40px; } .feature .card { width: 54%; } .feature .caption { padding: 18px 20px 20px; } }
+@container (min-width: 1000px) {
+  .feature { margin-top: calc(20 * var(--u)); margin-bottom: calc(20 * var(--u)); padding: calc(120 * var(--u)) calc(123 * var(--u)); }
+  .feature .card { width: calc(640 * var(--u)); }
+  .feature .caption { padding: calc(24 * var(--u)) calc(28 * var(--u)) calc(28 * var(--u)); }
+}
+/* featured cards: the same thin black frame as the other pieces, around the sheet and under the photo */
+.feature .card { border: var(--line) solid var(--text-primary); }
+.feature .frame { border-bottom: var(--line) solid var(--text-primary); }
+
+/* the second photo shows only while the pointer is on the card itself, not on the space or background around it */
+@media (hover: hover) { .item:hover .frame-next { opacity: 0; } .item .card:hover .frame-next { opacity: 1; } }
+
+/* featured bands, shorter: square photo, less background above and below, so a whole band fits a laptop screen */
+.feature .frame { aspect-ratio: 1; }
+.feature .frame img { object-position: 50% 62%; }
+.feature { padding-top: 44px; padding-bottom: 44px; }
+.feature-bg { object-position: 50% 60%; }
+@container (min-width: 600px) { .feature { padding-top: 56px; padding-bottom: 56px; } .feature .card { width: 50%; } }
+@container (min-width: 1000px) {
+  .feature { padding-top: calc(70 * var(--u)); padding-bottom: calc(70 * var(--u)); }
+  .feature .card { width: calc(500 * var(--u)); }
+  .feature .caption { padding: calc(18 * var(--u)) calc(22 * var(--u)) calc(20 * var(--u)); }
+}
+/* titles: one weight for the three languages, separated by slashes */
+.title-type .t-blue { font-weight: 400; -webkit-text-stroke: 0.028em currentColor; }
+
+/* a featured piece off the centre: the card starts at the third column */
+.feature-offset .card { margin-left: 18%; }
+@container (min-width: 600px) { .feature-offset .card { margin-left: 33%; } }
+@container (min-width: 1000px) { .feature-offset .card { margin-left: calc(50% + 22 * var(--u)); } }

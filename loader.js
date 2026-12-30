@@ -1,7 +1,7 @@
 // Loading screen: shown while a page loads and as soon as a link to another page is clicked.
 (() => {
   const root = document.documentElement;
-  const MIN = 360; // ms: long enough for the three logos to show once
+  const MIN = 620; // ms: long enough for the four motifs to appear once
   let done = false;
   const hide = () => {
     if (done) return;
